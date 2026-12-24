@@ -1,0 +1,264 @@
+
+.agro-gestion {
+  --gestion-green: #193c27;
+  --gestion-dark: #102d1b;
+  --gestion-gold: #c5a04c;
+  --gestion-cream: #f8f6eb;
+
+  background: var(--gestion-cream);
+  color: var(--gestion-dark);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+.gestion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  background: var(--gestion-cream);
+}
+
+.gestion-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gestion-green);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.gestion-brand span {
+  font-size: 30px;
+}
+
+.gestion-brand small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 4px;
+}
+
+.gestion-nav {
+  color: var(--gestion-green);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.gestion-hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 35, 20, 0.88),
+      rgba(12, 35, 20, 0.35)
+    ),
+    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=90')
+    center/cover;
+  color: white;
+}
+
+.gestion-hero-content {
+  max-width: 750px;
+}
+
+.gestion-hero-content > p:first-child {
+  color: var(--gestion-gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gestion-hero h1 {
+  font-size: clamp(50px, 8vw, 90px);
+  line-height: 1.05;
+  margin: 30px 0;
+  font-weight: 800;
+}
+
+.gestion-hero h1 span {
+  color: var(--gestion-gold);
+}
+
+.gestion-subtitle {
+  font-size: 20px;
+  margin-bottom: 35px;
+}
+
+.gestion-hero-button {
+  display: inline-block;
+  padding: 15px 25px;
+  background: var(--gestion-gold);
+  color: var(--gestion-dark);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.gestion-activities {
+  padding: 100px 8%;
+}
+
+.gestion-intro {
+  max-width: 700px;
+  margin-bottom: 55px;
+}
+
+.gestion-intro > p {
+  color: var(--gestion-gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.gestion-intro h2 {
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 20px 0;
+  color: var(--gestion-green);
+}
+
+.gestion-intro h2 em {
+  color: var(--gestion-gold);
+  font-style: normal;
+}
+
+.gestion-intro > span {
+  line-height: 1.8;
+  color: #647064;
+}
+
+.gestion-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.gestion-card {
+  background: white;
+  overflow: hidden;
+}
+
+.gestion-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s;
+}
+
+.gestion-card:hover img {
+  transform: scale(1.04);
+}
+
+.gestion-card-content {
+  padding: 28px;
+}
+
+.gestion-card-content > span {
+  color: var(--gestion-gold);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.gestion-card h3 {
+  font-size: 25px;
+  margin: 12px 0;
+  color: var(--gestion-green);
+}
+
+.gestion-card p {
+  line-height: 1.7;
+  color: #667064;
+}
+
+.gestion-banner {
+  margin: 0 8% 80px;
+  padding: 55px;
+  background: var(--gestion-green);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.gestion-banner p {
+  color: var(--gestion-gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.gestion-banner h2 {
+  max-width: 650px;
+  font-size: 32px;
+  line-height: 1.3;
+}
+
+.gestion-banner a {
+  display: inline-block;
+  padding: 15px 22px;
+  background: var(--gestion-gold);
+  color: var(--gestion-dark);
+  text-decoration: none;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.gestion-footer {
+  padding: 30px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid #dedbcc;
+  font-size: 13px;
+}
+
+.gestion-footer a {
+  color: var(--gestion-green);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .gestion-header {
+    padding: 20px 5%;
+  }
+
+  .gestion-hero {
+    min-height: 480px;
+    padding: 50px 7%;
+  }
+
+  .gestion-activities {
+    padding: 65px 6%;
+  }
+
+  .gestion-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gestion-card img {
+    height: 250px;
+  }
+
+  .gestion-banner {
+    margin: 0 6% 50px;
+    padding: 35px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gestion-banner h2 {
+    font-size: 25px;
+  }
+
+  .gestion-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}

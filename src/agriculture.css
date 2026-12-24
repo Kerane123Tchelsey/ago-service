@@ -1,0 +1,343 @@
+
+/* PAGE AGRICULTURE AGRO-SERVICE */
+
+.agro-agriculture {
+  --agri-green: #193c27;
+  --agri-dark: #102d1b;
+  --agri-gold: #c5a04c;
+  --agri-cream: #f8f6eb;
+
+  background: var(--agri-cream);
+  color: var(--agri-dark);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+/* HEADER */
+
+.agro-agri-header {
+  height: 78px;
+  padding: 0 4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--agri-dark);
+  border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.agro-agri-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: white;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.agro-agri-logo {
+  font-size: 38px;
+}
+
+.agro-agri-brand small {
+  display: block;
+  color: var(--agri-gold);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.agro-agri-nav {
+  color: white;
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+}
+
+/* HERO */
+
+.agro-agri-hero {
+  min-height: 330px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(11, 43, 24, .96) 0%,
+      rgba(11, 43, 24, .83) 30%,
+      rgba(11, 43, 24, .15) 75%
+    ),
+    url('https://soweda.cm/storage/posts/1622214550_growing%20maize.jpg')
+    center 55% / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  padding: 35px 5%;
+}
+
+.agro-agri-hero-content {
+  max-width: 650px;
+}
+
+.agro-agri-eyebrow {
+  color: var(--agri-gold);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.agro-agri-hero h1 {
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(45px, 6vw, 78px);
+  font-weight: 700;
+  line-height: .98;
+  margin: 0;
+}
+
+.agro-agri-hero h1 span {
+  color: #e1b75e;
+}
+
+.agro-agri-hero-subtitle {
+  color: white;
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin-top: 22px;
+}
+
+/* CULTURES */
+
+.agro-agri-gallery {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  gap: 35px;
+  padding: 35px 4.5%;
+  align-items: center;
+}
+
+.agro-agri-intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.12;
+  margin: 18px 0 25px;
+  color: var(--agri-dark);
+}
+
+.agro-agri-intro h2 em {
+  font-weight: 600;
+}
+
+.agro-agri-description {
+  color: #444b40;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.agro-agri-gold-line {
+  display: block;
+  width: 90px;
+  height: 3px;
+  background: var(--agri-gold);
+  margin-top: 25px;
+}
+
+.agro-agri-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.agro-agri-card {
+  height: 175px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #d7dfcf;
+}
+
+.agro-agri-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s ease;
+}
+
+.agro-agri-card:hover img {
+  transform: scale(1.06);
+}
+
+.agro-agri-card-label {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--agri-green);
+  color: white;
+  padding-right: 20px;
+  border-radius: 0 20px 20px 0;
+}
+
+.agro-agri-card-label span {
+  background: var(--agri-gold);
+  color: white;
+  font-weight: 800;
+  padding: 8px 10px;
+}
+
+.agro-agri-card-label h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* CONTACT BANNER */
+
+.agro-agri-banner {
+  margin: 0 1.5% 20px;
+  min-height: 110px;
+  padding: 25px 35px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+
+  background:
+    linear-gradient(90deg, rgba(13,45,24,.95), rgba(13,45,24,.76)),
+    url('https://soweda.cm/storage/posts/1622214550_growing%20maize.jpg')
+    center / cover;
+
+  color: white;
+}
+
+.agro-agri-banner p {
+  color: var(--agri-gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.agro-agri-banner h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(20px, 3vw, 33px);
+  margin: 10px 0 0;
+}
+
+.agro-agri-button {
+  background: #dcb354;
+  color: var(--agri-dark);
+  padding: 16px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: .3s;
+}
+
+.agro-agri-button:hover {
+  background: white;
+}
+
+/* FOOTER */
+
+.agro-agri-footer {
+  min-height: 75px;
+  padding: 20px 4%;
+  background: var(--agri-dark);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.agro-agri-footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.agro-agri-footer-brand {
+  font-weight: 800;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .agro-agri-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .agro-agri-intro {
+    max-width: 650px;
+  }
+
+  .agro-agri-card {
+    height: 190px;
+  }
+}
+
+@media (max-width: 650px) {
+  .agro-agri-header {
+    height: 70px;
+    padding: 0 18px;
+  }
+
+  .agro-agri-brand {
+    font-size: 18px;
+  }
+
+  .agro-agri-logo {
+    font-size: 28px;
+  }
+
+  .agro-agri-nav {
+    font-size: 14px;
+  }
+
+  .agro-agri-hero {
+    min-height: 350px;
+    padding: 30px 22px;
+    background-position: 60% center;
+  }
+
+  .agro-agri-hero h1 {
+    font-size: 48px;
+  }
+
+  .agro-agri-gallery {
+    padding: 30px 20px;
+    gap: 25px;
+  }
+
+  .agro-agri-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .agro-agri-card {
+    height: 145px;
+  }
+
+  .agro-agri-card-label {
+    gap: 7px;
+    padding-right: 10px;
+  }
+
+  .agro-agri-card-label h3 {
+    font-size: 13px;
+  }
+
+  .agro-agri-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 20px;
+  }
+
+  .agro-agri-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

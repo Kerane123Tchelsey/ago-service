@@ -1,0 +1,264 @@
+
+.agro-pastoral {
+  --pastoral-green: #193c27;
+  --pastoral-dark: #102d1b;
+  --pastoral-gold: #c5a04c;
+  --pastoral-cream: #f8f6eb;
+
+  background: var(--pastoral-cream);
+  color: var(--pastoral-dark);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+.pastoral-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 8%;
+  background: var(--pastoral-cream);
+}
+
+.pastoral-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--pastoral-green);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 19px;
+}
+
+.pastoral-brand span {
+  font-size: 30px;
+}
+
+.pastoral-brand small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 4px;
+}
+
+.pastoral-nav {
+  color: var(--pastoral-green);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.pastoral-hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 35, 20, 0.88),
+      rgba(12, 35, 20, 0.35)
+    ),
+    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=90')
+    center/cover;
+  color: white;
+}
+
+.pastoral-hero-content {
+  max-width: 750px;
+}
+
+.pastoral-hero-content > p:first-child {
+  color: var(--pastoral-gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pastoral-hero h1 {
+  font-size: clamp(50px, 8vw, 90px);
+  line-height: 1.05;
+  margin: 30px 0;
+  font-weight: 800;
+}
+
+.pastoral-hero h1 span {
+  color: var(--pastoral-gold);
+}
+
+.pastoral-subtitle {
+  font-size: 20px;
+  margin-bottom: 35px;
+}
+
+.pastoral-hero-button {
+  display: inline-block;
+  padding: 15px 25px;
+  background: var(--pastoral-gold);
+  color: var(--pastoral-dark);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.pastoral-activities {
+  padding: 100px 8%;
+}
+
+.pastoral-intro {
+  max-width: 700px;
+  margin-bottom: 55px;
+}
+
+.pastoral-intro > p {
+  color: var(--pastoral-gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.pastoral-intro h2 {
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 20px 0;
+  color: var(--pastoral-green);
+}
+
+.pastoral-intro h2 em {
+  color: var(--pastoral-gold);
+  font-style: normal;
+}
+
+.pastoral-intro > span {
+  line-height: 1.8;
+  color: #647064;
+}
+
+.pastoral-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.pastoral-card {
+  background: white;
+  overflow: hidden;
+}
+
+.pastoral-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s;
+}
+
+.pastoral-card:hover img {
+  transform: scale(1.04);
+}
+
+.pastoral-card-content {
+  padding: 28px;
+}
+
+.pastoral-card-content > span {
+  color: var(--pastoral-gold);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.pastoral-card h3 {
+  font-size: 25px;
+  margin: 12px 0;
+  color: var(--pastoral-green);
+}
+
+.pastoral-card p {
+  line-height: 1.7;
+  color: #667064;
+}
+
+.pastoral-banner {
+  margin: 0 8% 80px;
+  padding: 55px;
+  background: var(--pastoral-green);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.pastoral-banner p {
+  color: var(--pastoral-gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.pastoral-banner h2 {
+  max-width: 650px;
+  font-size: 32px;
+  line-height: 1.3;
+}
+
+.pastoral-banner a {
+  display: inline-block;
+  padding: 15px 22px;
+  background: var(--pastoral-gold);
+  color: var(--pastoral-dark);
+  text-decoration: none;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pastoral-footer {
+  padding: 30px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid #dedbcc;
+  font-size: 13px;
+}
+
+.pastoral-footer a {
+  color: var(--pastoral-green);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .pastoral-header {
+    padding: 20px 5%;
+  }
+
+  .pastoral-hero {
+    min-height: 480px;
+    padding: 50px 7%;
+  }
+
+  .pastoral-activities {
+    padding: 65px 6%;
+  }
+
+  .pastoral-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pastoral-card img {
+    height: 250px;
+  }
+
+  .pastoral-banner {
+    margin: 0 6% 50px;
+    padding: 35px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pastoral-banner h2 {
+    font-size: 25px;
+  }
+
+  .pastoral-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
