@@ -1,5 +1,5 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+
 
 :root {
   font-family: 'DM Sans', sans-serif;
@@ -115,7 +115,7 @@ a {
   align-items: center;
   padding: 85px 10%;
   color: white;
-  background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85');
+  background-image: url('/images/image-fe1e24812e56.webp');
   background-size: cover;
   background-position: center;
 }
@@ -408,7 +408,7 @@ a {
 .activities-image {
   position: relative;
   min-height: 570px;
-  background-image: url('https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?auto=format&fit=crop&w=1200&q=85');
+  background-image: url('/images/image-63b8c4671603.webp');
   background-size: cover;
   background-position: center;
 }

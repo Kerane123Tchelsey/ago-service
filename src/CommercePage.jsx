@@ -8,28 +8,28 @@ const activites = [
     description:
       'Développement des activités commerciales et échanges de produits divers.',
     image:
-      'https://www.cameroontradehub.cm/uploads/media/article/0001/02/thumb_1156_article_big.jpeg',
+      '/images/image-45c9bd68a321.webp',
   },
   {
     title: 'Approvisionnement',
     description:
       'Fourniture et approvisionnement en produits et marchandises.',
     image:
-      'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-49acb1066061.webp',
   },
   {
     title: 'Distribution',
     description:
       'Organisation de la distribution et de la commercialisation des produits.',
     image:
-      'https://images.unsplash.com/photo-1580674285054-bed31e145f59?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-652340e54507.webp',
   },
   {
     title: 'Prestations de services',
     description:
       'Accompagnement et réalisation de diverses prestations destinées aux particuliers et aux entreprises.',
     image:
-      'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-fd3fa63ef7f1.webp',
   },
 ]
 

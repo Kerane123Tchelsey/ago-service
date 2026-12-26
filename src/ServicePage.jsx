@@ -32,32 +32,32 @@ const cultures = [
   {
     name: 'Maïs',
     image:
-      'https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-3b26e5fe6938.webp',
   },
   {
     name: 'Pomme de terre',
     image:
-      'https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-639e38ed82b7.webp',
   },
   {
     name: 'Cacao',
     image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Ateh_Eldeno_harvesting_coacoa.jpg?width=1000',
+      '/images/image-a6939c8c1ca2.webp',
   },
   {
     name: 'Plantain',
     image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/A_plantain_farm.jpg?width=1200',
+      '/images/image-727765d398ea.webp',
   },
   {
     name: 'Palmier à huile',
     image:
-      'https://commons.wikimedia.org/wiki/Special:FilePath/Plantation_Socapalm_%C3%A0_Souza.jpg?width=1200',
+      '/images/image-dd1f45d4391f.webp',
   },
   {
     name: 'Cultures maraîchères',
     image:
-      'https://images.pexels.com/photos/14776851/pexels-photo-14776851.jpeg?auto=compress&cs=tinysrgb&w=1000',
+      '/images/image-a87dab8d269d.webp',
   },
 ]
 
@@ -128,7 +128,7 @@ function AgriculturePage() {
                 loading="lazy"
                 onError={(event) => {
                   event.currentTarget.src =
-                    'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=85'
+                    '/images/image-d5926c6f6aac.webp'
                 }}
               />
 

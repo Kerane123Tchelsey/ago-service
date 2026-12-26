@@ -8,28 +8,28 @@ const activites = [
     description:
       'Développement et valorisation des activités d’élevage de bovins.',
     image:
-      'https://images.unsplash.com/photo-1559538541-a43a2123da4b?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-d7a5b44a60be.webp',
   },
   {
     title: 'Aviculture',
     description:
       'Élevage de volailles et développement des productions avicoles.',
     image:
-      'https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-67f8b951557a.webp',
   },
   {
     title: 'Élevage porcin',
     description:
       'Valorisation des activités d’élevage de porcs et de production animale.',
     image:
-      'https://upload.wikimedia.org/wikipedia/commons/8/82/Pig_farming_in_Cameroon_01.jpg',
+      '/images/image-c08a837769c5.webp',
   },
   {
     title: 'Pastoralisme',
     description:
       'Accompagnement et valorisation des activités pastorales.',
     image:
-      'https://images.unsplash.com/photo-1484557985045-edf25e08da73?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-85cea5b140be.webp',
   },
 ]
 

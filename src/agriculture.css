@@ -65,7 +65,7 @@
       rgba(11, 43, 24, .83) 30%,
       rgba(11, 43, 24, .15) 75%
     ),
-    url('https://soweda.cm/storage/posts/1622214550_growing%20maize.jpg')
+    url('/images/image-23bc03d6fee6.webp')
     center 55% / cover no-repeat;
 
   display: flex;
@@ -207,7 +207,7 @@
 
   background:
     linear-gradient(90deg, rgba(13,45,24,.95), rgba(13,45,24,.76)),
-    url('https://soweda.cm/storage/posts/1622214550_growing%20maize.jpg')
+    url('/images/image-23bc03d6fee6.webp')
     center / cover;
 
   color: white;

@@ -8,28 +8,28 @@ const activites = [
     description:
       'Organisation et gestion des activités agricoles et rurales.',
     image:
-      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-d5926c6f6aac.webp',
   },
   {
     title: 'Aménagement des terres',
     description:
       'Valorisation des espaces agricoles et préparation des terrains.',
     image:
-      'https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-3b26e5fe6938.webp',
   },
   {
     title: 'Matériel & équipements',
     description:
       'Utilisation et organisation des équipements nécessaires aux exploitations.',
     image:
-      'https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-9ca0c16c63fd.webp',
   },
   {
     title: 'Suivi des productions',
     description:
       'Suivi des cultures et valorisation des activités de production.',
     image:
-      'https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1000&q=85',
+      '/images/image-1b157eaf643a.webp',
   },
 ]
 
