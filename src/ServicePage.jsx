@@ -123,6 +123,8 @@ function AgriculturePage() {
           {cultures.map((culture, index) => (
             <article className="agro-agri-card" key={culture.name}>
               <img
+                loading="lazy"
+                decoding="async"
                 src={culture.image}
                 alt={`${culture.name} dans une exploitation agricole`}
                 loading="lazy"

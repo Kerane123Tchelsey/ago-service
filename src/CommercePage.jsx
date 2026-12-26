@@ -93,6 +93,8 @@ export default function CommercePage() {
           {activites.map((activite, index) => (
             <article className="commerce-card" key={activite.title}>
               <img
+                loading="lazy"
+                decoding="async"
                 src={activite.image}
                 alt={activite.title}
                 loading="lazy"
