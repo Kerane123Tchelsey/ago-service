@@ -3,7 +3,7 @@ import PastoralismePage from './PastoralismePage'
 import CommercePage from './CommercePage'
 import GestionPage from './GestionPage'
 import { Link, useParams } from 'react-router-dom'
-import agroLogo from './assets/agro-service-logo-transparent.png'
+import agroLogo from './assets/agro-service-logo-transparent.webp'
 import './App.css'
 import './agriculture.css'
 

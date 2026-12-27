@@ -13,7 +13,7 @@ import '@fontsource/playfair-display/600-italic.css'
 import { Link, Routes, Route } from 'react-router-dom'
 import './App.css'
 import ServicePage from './ServicePage.jsx'
-import agroLogo from './assets/agro-service-logo-transparent.png'
+import agroLogo from './assets/agro-service-logo-transparent.webp'
 
 const services = [
   {

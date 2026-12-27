@@ -1,6 +1,6 @@
 
 import { Link } from 'react-router-dom'
-import agroLogo from './assets/agro-service-logo-transparent.png'
+import agroLogo from './assets/agro-service-logo-transparent.webp'
 import './gestion.css'
 
 const activites = [
