@@ -1,5 +1,6 @@
 
 import { Link } from 'react-router-dom'
+import agroLogo from './assets/agro-service-logo-transparent.png'
 import './gestion.css'
 
 const activites = [
@@ -7,29 +8,25 @@ const activites = [
     title: 'Gestion des exploitations',
     description:
       'Organisation et gestion des activités agricoles et rurales.',
-    image:
-      '/images/image-d5926c6f6aac.webp',
+    image: '/images/image-d5926c6f6aac.webp',
   },
   {
     title: 'Aménagement des terres',
     description:
       'Valorisation des espaces agricoles et préparation des terrains.',
-    image:
-      '/images/image-3b26e5fe6938.webp',
+    image: '/images/image-3b26e5fe6938.webp',
   },
   {
     title: 'Matériel & équipements',
     description:
       'Utilisation et organisation des équipements nécessaires aux exploitations.',
-    image:
-      '/images/image-9ca0c16c63fd.webp',
+    image: '/images/image-9ca0c16c63fd.webp',
   },
   {
     title: 'Suivi des productions',
     description:
       'Suivi des cultures et valorisation des activités de production.',
-    image:
-      '/images/image-1b157eaf643a.webp',
+    image: '/images/image-1b157eaf643a.webp',
   },
 ]
 
@@ -39,11 +36,11 @@ export default function GestionPage() {
 
       <header className="gestion-header">
         <Link to="/" className="gestion-brand">
-          <span>🌿</span>
-          <div>
-            AGRO-SERVICE
-            <small>SARL · CAMEROUN</small>
-          </div>
+          <img
+            src={agroLogo}
+            alt="AGRO-SERVICE SARL"
+            className="gestion-logo"
+          />
         </Link>
 
         <Link to="/#services" className="gestion-nav">
@@ -97,7 +94,6 @@ export default function GestionPage() {
                 decoding="async"
                 src={activite.image}
                 alt={activite.title}
-                loading="lazy"
               />
 
               <div className="gestion-card-content">
@@ -130,7 +126,13 @@ export default function GestionPage() {
       </section>
 
       <footer className="gestion-footer">
-        <Link to="/">🌿 AGRO-SERVICE SARL</Link>
+        <Link to="/" className="gestion-footer-brand">
+          <img
+            src={agroLogo}
+            alt="AGRO-SERVICE SARL"
+            className="gestion-footer-logo"
+          />
+        </Link>
 
         <span>Agriculture · Élevage · Commerce</span>
 

@@ -341,3 +341,37 @@
     align-items: flex-start;
   }
 }
+/* LOGO AGRO-SERVICE */
+.agro-agri-brand {
+  display: flex;
+  align-items: center;
+}
+
+.agro-agri-logo {
+  display: block;
+  width: 145px;
+  height: auto;
+  object-fit: contain;
+}
+
+.agro-agri-footer-brand {
+  display: inline-flex;
+  align-items: center;
+}
+
+.agro-agri-footer-logo {
+  display: block;
+  width: 85px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .agro-agri-logo {
+    width: 115px;
+  }
+
+  .agro-agri-footer-logo {
+    width: 85px;
+  }
+}

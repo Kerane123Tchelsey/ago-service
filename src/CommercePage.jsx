@@ -1,5 +1,6 @@
 
 import { Link } from 'react-router-dom'
+import agroLogo from './assets/agro-service-logo-transparent.png'
 import './commerce.css'
 
 const activites = [
@@ -7,29 +8,25 @@ const activites = [
     title: 'Commerce général',
     description:
       'Développement des activités commerciales et échanges de produits divers.',
-    image:
-      '/images/image-45c9bd68a321.webp',
+    image: '/images/image-45c9bd68a321.webp',
   },
   {
     title: 'Approvisionnement',
     description:
       'Fourniture et approvisionnement en produits et marchandises.',
-    image:
-      '/images/image-49acb1066061.webp',
+    image: '/images/image-49acb1066061.webp',
   },
   {
     title: 'Distribution',
     description:
       'Organisation de la distribution et de la commercialisation des produits.',
-    image:
-      '/images/image-652340e54507.webp',
+    image: '/images/image-652340e54507.webp',
   },
   {
     title: 'Prestations de services',
     description:
       'Accompagnement et réalisation de diverses prestations destinées aux particuliers et aux entreprises.',
-    image:
-      '/images/image-fd3fa63ef7f1.webp',
+    image: '/images/image-fd3fa63ef7f1.webp',
   },
 ]
 
@@ -39,11 +36,11 @@ export default function CommercePage() {
 
       <header className="commerce-header">
         <Link to="/" className="commerce-brand">
-          <span>🌿</span>
-          <div>
-            AGRO-SERVICE
-            <small>SARL · CAMEROUN</small>
-          </div>
+          <img
+            src={agroLogo}
+            alt="AGRO-SERVICE SARL"
+            className="commerce-logo"
+          />
         </Link>
 
         <Link to="/#services" className="commerce-nav">
@@ -97,7 +94,6 @@ export default function CommercePage() {
                 decoding="async"
                 src={activite.image}
                 alt={activite.title}
-                loading="lazy"
               />
 
               <div className="commerce-card-content">
@@ -129,7 +125,13 @@ export default function CommercePage() {
       </section>
 
       <footer className="commerce-footer">
-        <Link to="/">🌿 AGRO-SERVICE SARL</Link>
+        <Link to="/" className="commerce-footer-brand">
+          <img
+            src={agroLogo}
+            alt="AGRO-SERVICE SARL"
+            className="commerce-footer-logo"
+          />
+        </Link>
 
         <span>Agriculture · Élevage · Commerce</span>
 

@@ -1,7 +1,9 @@
+
 import PastoralismePage from './PastoralismePage'
 import CommercePage from './CommercePage'
 import GestionPage from './GestionPage'
 import { Link, useParams } from 'react-router-dom'
+import agroLogo from './assets/agro-service-logo-transparent.png'
 import './App.css'
 import './agriculture.css'
 
@@ -31,33 +33,27 @@ const services = [
 const cultures = [
   {
     name: 'Maïs',
-    image:
-      '/images/image-3b26e5fe6938.webp',
+    image: '/images/image-3b26e5fe6938.webp',
   },
   {
     name: 'Pomme de terre',
-    image:
-      '/images/image-639e38ed82b7.webp',
+    image: '/images/image-639e38ed82b7.webp',
   },
   {
     name: 'Cacao',
-    image:
-      '/images/image-a6939c8c1ca2.webp',
+    image: '/images/image-a6939c8c1ca2.webp',
   },
   {
     name: 'Plantain',
-    image:
-      '/images/image-727765d398ea.webp',
+    image: '/images/image-727765d398ea.webp',
   },
   {
     name: 'Palmier à huile',
-    image:
-      '/images/image-dd1f45d4391f.webp',
+    image: '/images/image-dd1f45d4391f.webp',
   },
   {
     name: 'Cultures maraîchères',
-    image:
-      '/images/image-a87dab8d269d.webp',
+    image: '/images/image-a87dab8d269d.webp',
   },
 ]
 
@@ -66,11 +62,11 @@ function AgriculturePage() {
     <main className="agro-agriculture">
       <header className="agro-agri-header">
         <Link to="/" className="agro-agri-brand">
-          <span className="agro-agri-logo">🌿</span>
-          <span>
-            AGRO-SERVICE
-            <small>SARL · CAMEROUN</small>
-          </span>
+          <img
+            src={agroLogo}
+            alt="AGRO-SERVICE SARL"
+            className="agro-agri-logo"
+          />
         </Link>
 
         <Link to="/#services" className="agro-agri-nav">
@@ -127,7 +123,6 @@ function AgriculturePage() {
                 decoding="async"
                 src={culture.image}
                 alt={`${culture.name} dans une exploitation agricole`}
-                loading="lazy"
                 onError={(event) => {
                   event.currentTarget.src =
                     '/images/image-d5926c6f6aac.webp'
@@ -158,7 +153,11 @@ function AgriculturePage() {
 
       <footer className="agro-agri-footer">
         <Link to="/" className="agro-agri-footer-brand">
-          🌿 AGRO-SERVICE SARL
+          <img
+            src={agroLogo}
+            alt="AGRO-SERVICE SARL"
+            className="agro-agri-footer-logo"
+          />
         </Link>
 
         <span>Agriculture · Pastoralisme · Commerce</span>
@@ -201,18 +200,10 @@ export default function ServicePage() {
     )
   }
 
-  if (Number(id) === 1) {
-    return <AgriculturePage />
-  }
-  if (Number(id) === 2) {
-  return <PastoralismePage />
-  }
-  if (Number(id) === 3) {
-  return <GestionPage />
-  }
-  if (Number(id) === 4) {
-  return <CommercePage />
-}
+  if (Number(id) === 1) return <AgriculturePage />
+  if (Number(id) === 2) return <PastoralismePage />
+  if (Number(id) === 3) return <GestionPage />
+  if (Number(id) === 4) return <CommercePage />
 
   return <OtherServicePage service={service} />
 }

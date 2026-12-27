@@ -262,3 +262,37 @@
     text-align: center;
   }
 }
+/* LOGO AGRO-SERVICE */
+.gestion-brand {
+  display: flex;
+  align-items: center;
+}
+
+.gestion-logo {
+  display: block;
+  width: 145px;
+  height: auto;
+  object-fit: contain;
+}
+
+.gestion-footer-brand {
+  display: inline-flex;
+  align-items: center;
+}
+
+.gestion-footer-logo {
+  display: block;
+  width: 85px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .gestion-logo {
+    width: 115px;
+  }
+
+  .gestion-footer-logo {
+    width: 85px;
+  }
+}

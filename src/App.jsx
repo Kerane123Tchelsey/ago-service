@@ -1,3 +1,4 @@
+
 import '@fontsource/dm-sans/400.css'
 import '@fontsource/dm-sans/500.css'
 import '@fontsource/dm-sans/600.css'
@@ -8,9 +9,11 @@ import '@fontsource/playfair-display/600.css'
 import '@fontsource/playfair-display/700.css'
 import '@fontsource/playfair-display/500-italic.css'
 import '@fontsource/playfair-display/600-italic.css'
+
 import { Link, Routes, Route } from 'react-router-dom'
 import './App.css'
 import ServicePage from './ServicePage.jsx'
+import agroLogo from './assets/agro-service-logo-transparent.png'
 
 const services = [
   {
@@ -41,8 +44,11 @@ function HomePage() {
       {/* NAVIGATION */}
       <header className="header">
         <a href="#accueil" className="brand">
-          <h2>AGRO-SERVICE</h2>
-          <span>SARL · CAMEROUN</span>
+          <img
+            src={agroLogo}
+            alt="AGRO-SERVICE SARL"
+            className="brand-logo"
+          />
         </a>
 
         <nav className="navbar">
@@ -278,7 +284,11 @@ function HomePage() {
       {/* FOOTER */}
       <footer className="footer">
         <div>
-          <strong>AGRO-SERVICE SARL</strong>
+          <img
+            src={agroLogo}
+            alt="AGRO-SERVICE SARL"
+            className="footer-logo"
+          />
           <p>Agriculture · Pastoralisme · Commerce</p>
         </div>
 
