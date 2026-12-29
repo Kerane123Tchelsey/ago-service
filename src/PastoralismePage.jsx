@@ -1,94 +1,92 @@
 
 import { Link } from 'react-router-dom'
-import agroLogo from './assets/agro-service-logo-transparent.webp'
-import './commerce.css'
+import './pastoralisme.css'
 
 const activites = [
   {
-    title: 'Commerce général',
+    title: 'Élevage bovin',
     description:
-      'Développement des activités commerciales et échanges de produits divers.',
-    image: '/images/image-45c9bd68a321.webp',
+      'Développement et valorisation des activités d’élevage de bovins.',
+    image: '/images/image-d7a5b44a60be.webp',
   },
   {
-    title: 'Approvisionnement',
+    title: 'Aviculture',
     description:
-      'Fourniture et approvisionnement en produits et marchandises.',
-    image: '/images/image-49acb1066061.webp',
+      'Élevage de volailles et développement des productions avicoles.',
+    image: '/images/image-67f8b951557a.webp',
   },
   {
-    title: 'Distribution',
+    title: 'Élevage porcin',
     description:
-      'Organisation de la distribution et de la commercialisation des produits.',
-    image: '/images/image-652340e54507.webp',
+      'Valorisation des activités d’élevage de porcs et de production animale.',
+    image: '/images/image-c08a837769c5.webp',
   },
   {
-    title: 'Prestations de services',
+    title: 'Pastoralisme',
     description:
-      'Accompagnement et réalisation de diverses prestations destinées aux particuliers et aux entreprises.',
-    image: '/images/image-fd3fa63ef7f1.webp',
+      'Accompagnement et valorisation des activités pastorales.',
+    image: '/images/image-85cea5b140be.webp',
   },
 ]
 
-export default function CommercePage() {
+export default function PastoralismePage() {
   return (
-    <main className="agro-commerce">
-
-      <header className="commerce-header">
-        <Link to="/" className="commerce-brand">
-          <img
-            src={agroLogo}
-            alt="AGRO-SERVICE SARL"
-            className="commerce-logo"
-          />
+    <main className="agro-pastoral">
+      <header className="pastoral-header">
+        <Link to="/" className="pastoral-brand">
+          <span>🌿</span>
+          <div>
+            AGRO-SERVICE
+            <small>SARL · CAMEROUN</small>
+          </div>
         </Link>
 
-        <Link to="/#services" className="commerce-nav">
+        <Link to="/#services" className="pastoral-nav">
           Nos services ↗
         </Link>
       </header>
 
-      <section className="commerce-hero">
-        <div className="commerce-hero-content">
-          <p>AGRO-SERVICE SARL · SERVICES & COMMERCE</p>
+      <section className="pastoral-hero">
+        <div className="pastoral-hero-content">
+          <p>AGRO-SERVICE SARL · ÉLEVAGE &amp; PASTORALISME</p>
 
           <h1>
-            Échanger.
+            Élever.
             <br />
-            Entreprendre.
+            Développer.
             <br />
-            <span>Développer.</span>
+            <span>Valoriser.</span>
           </h1>
 
-          <p className="commerce-subtitle">
-            Des échanges au service des opportunités.
+          <p className="pastoral-subtitle">
+            L’élevage au cœur du développement.
           </p>
 
-          <Link to="/#contact" className="commerce-hero-button">
+          <Link to="/#contact" className="pastoral-hero-button">
             Découvrir nos activités ↓
           </Link>
         </div>
       </section>
 
-      <section className="commerce-activities">
-        <div className="commerce-intro">
+      <section className="pastoral-activities">
+        <div className="pastoral-intro">
           <p>NOS DOMAINES D’ACTIVITÉ</p>
 
           <h2>
-            Des services
+            Des activités
             <br />
-            <em>au cœur des échanges.</em>
+            <em>pour un avenir durable.</em>
           </h2>
 
           <span>
-            Découvrez nos activités commerciales et nos différentes
-            prestations de services.
+            Découvrez nos différents domaines d’élevage
+            et de développement pastoral.
           </span>
         </div>
 
-        <div className="commerce-grid">
+        <div className="pastoral-grid">
           {activites.map((activite, index) => (
-            <article className="commerce-card" key={activite.title}>
+            <article className="pastoral-card" key={activite.title}>
               <img
                 loading="lazy"
                 decoding="async"
@@ -96,7 +94,7 @@ export default function CommercePage() {
                 alt={activite.title}
               />
 
-              <div className="commerce-card-content">
+              <div className="pastoral-card-content">
                 <span>
                   {String(index + 1).padStart(2, '0')}
                 </span>
@@ -110,12 +108,13 @@ export default function CommercePage() {
         </div>
       </section>
 
-      <section className="commerce-banner">
+      <section className="pastoral-banner">
         <div>
           <p>AGRO-SERVICE SARL · CAMEROUN</p>
 
           <h2>
-            Créons ensemble de nouvelles opportunités commerciales.
+            Ensemble, développons les opportunités
+            de l’élevage et du pastoralisme.
           </h2>
         </div>
 
@@ -124,20 +123,13 @@ export default function CommercePage() {
         </Link>
       </section>
 
-      <footer className="commerce-footer">
-        <Link to="/" className="commerce-footer-brand">
-          <img
-            src={agroLogo}
-            alt="AGRO-SERVICE SARL"
-            className="commerce-footer-logo"
-          />
-        </Link>
+      <footer className="pastoral-footer">
+        <Link to="/">🌿 AGRO-SERVICE SARL</Link>
 
         <span>Agriculture · Élevage · Commerce</span>
 
         <Link to="/#services">← Retour aux services</Link>
       </footer>
-
     </main>
   )
 }
