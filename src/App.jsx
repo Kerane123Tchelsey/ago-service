@@ -293,9 +293,7 @@ function HomePage() {
 
           <div className="contact-item">
             <h3>E-mail</h3>
-            <a href="mailto:agroservice237@gmail.com">
-              agroservice237@gmail.com
-            </a>
+            <p>agroservice237@gmail.com</p>
           </div>
         </div>
       </section>
