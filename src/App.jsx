@@ -279,6 +279,25 @@ function HomePage() {
             <p>Kuntz Daniel BAKANG</p>
           </div>
         </div>
+
+        <div className="contact-contacts">
+          <div className="contact-item">
+            <h3>Téléphone</h3>
+            <a href="tel:+237657886994">
+              +237 657 886 994
+            </a>
+            <a href="tel:+237654925180">
+              +237 654 925 180
+            </a>
+          </div>
+
+          <div className="contact-item">
+            <h3>E-mail</h3>
+            <a href="mailto:agroservice237@gmail.com">
+              agroservice237@gmail.com
+            </a>
+          </div>
+        </div>
       </section>
 
       {/* FOOTER */}
@@ -289,6 +308,7 @@ function HomePage() {
             alt="AGRO-SERVICE SARL"
             className="footer-logo"
           />
+
           <p>Agriculture · Pastoralisme · Commerce</p>
         </div>
 

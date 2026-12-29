@@ -1703,4 +1703,47 @@ a {
   }
 }
 
+/* COORDONNEES DE CONTACT */
+.contact-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+  margin-top: 35px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.contact-item h3 {
+  color: #c5a66b;
+  font-size: 14px;
+  margin: 0 0 5px;
+}
+
+.contact-item a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: #c5a66b;
+}
+
+@media (max-width: 600px) {
+  .contact-contacts {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+
+
+
 
